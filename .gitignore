@@ -1,0 +1,29 @@
+# Maven
+target/
+dependency-reduced-pom.xml
+
+# Banco de dados local (SQLite)
+data/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Variáveis de ambiente
+.env
+
+# Crash logs da JVM
+hs_err_pid*.log
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+*.swp
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
